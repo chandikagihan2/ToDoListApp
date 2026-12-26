@@ -1,17 +1,17 @@
-body {
-    font-family:arial, sans-serif;
-    background-color: whitesmoke;
+
+* {
     margin: 0;
-    padding: 40px 15px;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.container {
-    max-width: 800px;
-    margin: 0 auto;
-    background-color: white;
-    padding: 20px;
-    border-radius: 12px;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+    color: #1e293b;
+    min-height: 100vh;
 }
+
 
 h1 {
     text-align: center;
