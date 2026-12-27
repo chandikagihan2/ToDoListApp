@@ -106,6 +106,37 @@ body {
     color: #b8c9d1;
 }
 
+.main-content {
+    flex: 1;
+    padding: 35px 40px;
+    min-width: 0;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.welcome-text {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.top-header h1 {
+    font-size: 30px;
+    color: #102d3a;
+    font-weight: 700;
+}
+
+.top-header h1 span {
+    color: #e5a52e;
+}
+
 
 
 
