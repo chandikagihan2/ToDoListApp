@@ -225,3 +225,42 @@ body {
     border-radius: 20px;
     transition: width 0.4s ease;
 }
+
+
+.task-section {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-header h2 {
+    color: #102d3a;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.add-task-btn {
+    padding: 12px 20px;
+    background-color: #102d3a;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-task-btn:hover {
+    background-color: #1d4655;
+    transform: translateY(-2px);
+}
