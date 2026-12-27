@@ -87,6 +87,27 @@ body {
 }
 
 
+.sidebar-bottom {
+    margin-top: auto;
+    padding: 20px;
+    background-color: #1d4655;
+    border-radius: 12px;
+}
+
+.sidebar-bottom h3 {
+    font-size: 15px;
+    color: #f4b544;
+    margin-bottom: 10px;
+}
+
+.sidebar-bottom p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #b8c9d1;
+}
+
+
+
 
 
 
