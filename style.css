@@ -291,3 +291,16 @@ body {
     font-size: 13px;
     line-height: 1.6;
 }
+
+
+@media (max-width: 1100px) {
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        padding: 30px;
+    }
+
+}
