@@ -264,3 +264,30 @@ body {
     background-color: #1d4655;
     transform: translateY(-2px);
 }
+
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+}
+
+.empty-state h3 {
+    color: #102d3a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
