@@ -304,3 +304,67 @@ body {
     }
 
 }
+
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 75px;
+        padding: 25px 10px;
+        align-items: center;
+    }
+
+    .logo {
+        margin-bottom: 45px;
+    }
+
+    .logo h2,
+    .menu-title,
+    .nav-link:not(.active),
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .navigation {
+        width: 100%;
+    }
+
+    .nav-link {
+        justify-content: center;
+        padding: 14px 5px;
+        font-size: 0;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .top-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .top-header h1 {
+        font-size: 21px;
+    }
+
+    .profile span {
+        display: none;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .task-section {
+        padding: 18px;
+    }
+
+    .section-header {
+        gap: 15px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
