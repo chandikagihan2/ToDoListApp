@@ -370,6 +370,20 @@ body {
 }
 
 
+.main-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-stats {
+    width: 100%;
+}
+
+.task-section {
+    width: 100%;
+}
+
+
 .app-footer {
     margin-top: 30px;
     padding: 20px;
