@@ -319,7 +319,6 @@ body {
 
     .logo h2,
     .menu-title,
-    .nav-link:not(.active),
     .sidebar-bottom {
         display: none;
     }
