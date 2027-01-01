@@ -368,3 +368,16 @@ body {
     }
 
 }
+
+
+.app-footer {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+}
+
+.app-footer p {
+    color: #94a3b8;
+    font-size: 12px;
+}
